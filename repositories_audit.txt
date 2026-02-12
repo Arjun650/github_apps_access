@@ -1,0 +1,399 @@
+====================================================================================================
+GITHUB REPOSITORY AUDIT REPORT
+Generated: 2026-02-12 14:41:37
+====================================================================================================
+
+
+Repository: Arjun650
+URL: https://github.com/Arjun650/Arjun650
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: BL.UN.CSE22186
+URL: https://github.com/Arjun650/BL.UN.CSE22186
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: BlogWebsite
+URL: https://github.com/Arjun650/BlogWebsite
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: C-Programming
+URL: https://github.com/Arjun650/C-Programming
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: C4D-2024
+URL: https://github.com/Arjun650/C4D-2024
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: cloudComputing
+URL: https://github.com/Arjun650/cloudComputing
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: club-management-system
+URL: https://github.com/Arjun650/club-management-system
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: CPP_Lab-SemesterIII
+URL: https://github.com/Arjun650/CPP_Lab-SemesterIII
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: DataStructureAndAlgorithm-Sem-IV
+URL: https://github.com/Arjun650/DataStructureAndAlgorithm-Sem-IV
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: DesignAndAnalysisOfAlgorithm
+URL: https://github.com/Arjun650/DesignAndAnalysisOfAlgorithm
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: DFA_VendingMachine_Visualizer
+URL: https://github.com/Arjun650/DFA_VendingMachine_Visualizer
+Description: DFA visualizer of Vending Machine
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Diet-Plan
+URL: https://github.com/Arjun650/Diet-Plan
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Distributed
+URL: https://github.com/Arjun650/Distributed
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: ewaste
+URL: https://github.com/Arjun650/ewaste
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: express_microservice
+URL: https://github.com/Arjun650/express_microservice
+Description: This project is for setting up simple microservice using kafka and docker
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: FullStackUserPanel
+URL: https://github.com/Arjun650/FullStackUserPanel
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Hadoop-3.3.4-Windows-Installation-Guide
+URL: https://github.com/Arjun650/Hadoop-3.3.4-Windows-Installation-Guide
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: java
+URL: https://github.com/Arjun650/java
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: JavaLabPrograms
+URL: https://github.com/Arjun650/JavaLabPrograms
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Mini-Project
+URL: https://github.com/Arjun650/Mini-Project
+Description: Repository containing some mini Projects 
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: NumericalMethodAssignment
+URL: https://github.com/Arjun650/NumericalMethodAssignment
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: ppl
+URL: https://github.com/Arjun650/ppl
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: ProgramReasoning
+URL: https://github.com/Arjun650/ProgramReasoning
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Python
+URL: https://github.com/Arjun650/Python
+Description: This repository will track my practice programs in pythonn
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: pythonLab_III_Sem
+URL: https://github.com/Arjun650/pythonLab_III_Sem
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: React
+URL: https://github.com/Arjun650/React
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: ReactWorkshop
+URL: https://github.com/Arjun650/ReactWorkshop
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: rentalSystem
+URL: https://github.com/Arjun650/rentalSystem
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: rest-api-crud-example
+URL: https://github.com/Arjun650/rest-api-crud-example
+Description: rest-api-crud-example
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: rishuProject
+URL: https://github.com/Arjun650/rishuProject
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Scala
+URL: https://github.com/Arjun650/Scala
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: ShellScript_sem04
+URL: https://github.com/Arjun650/ShellScript_sem04
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: SNS_RealTimePostTagging
+URL: https://github.com/Arjun650/SNS_RealTimePostTagging
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: SoftwareEngineeringProject
+URL: https://github.com/Arjun650/SoftwareEngineeringProject
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+    - SanskarAgrahari-07 | Role: {'admin': False, 'maintain': False, 'push': True, 'triage': True, 'pull': True} | Type: User
+    - Krishna-Bhagat | Role: {'admin': False, 'maintain': False, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: test_portfolio
+URL: https://github.com/Arjun650/test_portfolio
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: thequantumloom
+URL: https://github.com/Arjun650/thequantumloom
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: UID-project--travel-Website-
+URL: https://github.com/Arjun650/UID-project--travel-Website-
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+    - aayushthakur300 | Role: {'admin': False, 'maintain': False, 'push': True, 'triage': True, 'pull': True} | Type: User
+    - SanskarAgrahari-07 | Role: {'admin': False, 'maintain': False, 'push': True, 'triage': True, 'pull': True} | Type: User
+    - Krishna-Bhagat | Role: {'admin': False, 'maintain': False, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: vendingMachineVisualizer-TOC-
+URL: https://github.com/Arjun650/vendingMachineVisualizer-TOC-
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
+
+
+Repository: Verilog_sem04
+URL: https://github.com/Arjun650/Verilog_sem04
+Description: None
+Private: No
+----------------------------------------------------------------------------------------------------
+  COLLABORATORS:
+    - Arjun650 | Role: {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True} | Type: User
+  TEAMS: None
